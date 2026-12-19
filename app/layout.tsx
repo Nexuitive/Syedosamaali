@@ -1,13 +1,15 @@
 import "./globals.css";
-import { Sora } from "next/font/google";
+import localFont from "next/font/local";
 
-const sora = Sora({
-  subsets: ["latin"],
+const sora = localFont({
+  src: "../public/assets/sora.woff2",
+  weight: "100 800",
+  display: "swap",
 });
 
 export const metadata = {
-  title: "Nexuitive",
-  description: "Premium Digital Experiences",
+  title: "Syed Osama Ali | Developer & Digital Entrepreneur",
+  description: "Selected websites, digital resumes, SEO case studies, and digital marketing work by Syed Osama Ali.",
 };
 
 export default function RootLayout({

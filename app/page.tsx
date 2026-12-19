@@ -18,6 +18,8 @@ import {
   FaPalette,
 } from "react-icons/fa";
 
+import SelectedWork from "./selected-work";
+
 export default function Home() {
 
   const { scrollYProgress } = useScroll();
@@ -131,6 +133,10 @@ export default function Home() {
                 Explore Services
               </button>
 
+            </a>
+
+            <a href="#selected-work" className="border border-white/20 px-8 py-4 rounded-full font-semibold hover:border-purple-500 hover:bg-white/[0.03] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-purple-400 transition-all duration-300">
+              View Work
             </a>
 
           </div>
@@ -253,6 +259,7 @@ export default function Home() {
 
                 {[
                   "Website Development",
+                  "Digital Resumes & Portfolios",
                   "Shopify",
                   "WordPress",
                   "Wix",
@@ -487,7 +494,7 @@ export default function Home() {
       </section>
 
       {/* ABOUT */}
-      <section className="py-24 px-6 relative z-10">
+      <section id="about" className="py-24 px-6 relative z-10">
 
         <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
 
@@ -572,6 +579,8 @@ export default function Home() {
         </div>
 
       </section>
+
+      <SelectedWork />
 
       {/* CONTACT */}
       <section className="py-24 px-6 relative z-10">
